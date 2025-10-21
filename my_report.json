@@ -1,0 +1,2298 @@
+{
+  "analysis_timestamp": "2025-10-21 18:14:14",
+  "analysis_duration_seconds": 94.45,
+  "total_files_analyzed": 18,
+  "secure_files": 0,
+  "insecure_files": 18,
+  "files_with_errors": 0,
+  "security_score": 56.78,
+  "detailed_results": [
+    {
+      "file_path": "exploitdb\\package-lock.json",
+      "is_secure": false,
+      "overall_confidence": 0.6843586564064026,
+      "chunks_analyzed": 105,
+      "insecure_chunks": 63,
+      "total_risk_score": 126.0,
+      "chunk_details": [
+        {
+          "chunk_number": 1,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9909900426864624,
+          "threshold": 0.68,
+          "confidence": 0.9909900426864624,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 2,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7658767104148865,
+          "threshold": 0.68,
+          "confidence": 0.7658767104148865,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 3,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7828350067138672,
+          "threshold": 0.68,
+          "confidence": 0.7828350067138672,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 4,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.823729395866394,
+          "threshold": 0.68,
+          "confidence": 0.823729395866394,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 5,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8811679482460022,
+          "threshold": 0.68,
+          "confidence": 0.8811679482460022,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 6,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8281181454658508,
+          "threshold": 0.68,
+          "confidence": 0.8281181454658508,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 7,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7042070031166077,
+          "threshold": 0.68,
+          "confidence": 0.7042070031166077,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 8,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9231482744216919,
+          "threshold": 0.68,
+          "confidence": 0.9231482744216919,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 9,
+          "verdict": "uncertain",
+          "ml_confidence": 0.522281289100647,
+          "threshold": 0.68,
+          "confidence": 0.522281289100647
+        },
+        {
+          "chunk_number": 10,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8922415375709534,
+          "threshold": 0.68,
+          "confidence": 0.8922415375709534,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 11,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7749744057655334,
+          "threshold": 0.68,
+          "confidence": 0.7749744057655334,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 12,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.6904451847076416,
+          "threshold": 0.68,
+          "confidence": 0.6904451847076416,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 13,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7962837219238281,
+          "threshold": 0.68,
+          "confidence": 0.7962837219238281,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 14,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8293907046318054,
+          "threshold": 0.68,
+          "confidence": 0.8293907046318054,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 15,
+          "verdict": "uncertain",
+          "ml_confidence": 0.50274258852005,
+          "threshold": 0.68,
+          "confidence": 0.50274258852005
+        },
+        {
+          "chunk_number": 16,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7274499535560608,
+          "threshold": 0.68,
+          "confidence": 0.7274499535560608,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 17,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8285695314407349,
+          "threshold": 0.68,
+          "confidence": 0.8285695314407349,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 18,
+          "verdict": "uncertain",
+          "ml_confidence": 0.6242035627365112,
+          "threshold": 0.68,
+          "confidence": 0.6242035627365112
+        },
+        {
+          "chunk_number": 19,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9208173155784607,
+          "threshold": 0.68,
+          "confidence": 0.9208173155784607,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 20,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8516102433204651,
+          "threshold": 0.68,
+          "confidence": 0.8516102433204651,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 21,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5787217617034912,
+          "threshold": 0.68,
+          "confidence": 0.5787217617034912
+        },
+        {
+          "chunk_number": 22,
+          "verdict": "uncertain",
+          "ml_confidence": 0.543491542339325,
+          "threshold": 0.68,
+          "confidence": 0.543491542339325
+        },
+        {
+          "chunk_number": 23,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8631739020347595,
+          "threshold": 0.68,
+          "confidence": 0.8631739020347595,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 24,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7021414041519165,
+          "threshold": 0.68,
+          "confidence": 0.7021414041519165,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 25,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5370850563049316,
+          "threshold": 0.68,
+          "confidence": 0.5370850563049316
+        },
+        {
+          "chunk_number": 26,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9496120810508728,
+          "threshold": 0.68,
+          "confidence": 0.9496120810508728,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 27,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8650661706924438,
+          "threshold": 0.68,
+          "confidence": 0.8650661706924438,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 28,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8271701335906982,
+          "threshold": 0.68,
+          "confidence": 0.8271701335906982,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 29,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7634449601173401,
+          "threshold": 0.68,
+          "confidence": 0.7634449601173401,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 30,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5404812097549438,
+          "threshold": 0.68,
+          "confidence": 0.5404812097549438
+        },
+        {
+          "chunk_number": 31,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7972654700279236,
+          "threshold": 0.68,
+          "confidence": 0.7972654700279236,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 32,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8044940829277039,
+          "threshold": 0.68,
+          "confidence": 0.8044940829277039,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 33,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5959099531173706,
+          "threshold": 0.68,
+          "confidence": 0.5959099531173706
+        },
+        {
+          "chunk_number": 34,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.955948531627655,
+          "threshold": 0.68,
+          "confidence": 0.955948531627655,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 35,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8179972767829895,
+          "threshold": 0.68,
+          "confidence": 0.8179972767829895,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 36,
+          "verdict": "uncertain",
+          "ml_confidence": 0.6131653189659119,
+          "threshold": 0.68,
+          "confidence": 0.6131653189659119
+        },
+        {
+          "chunk_number": 37,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5913463234901428,
+          "threshold": 0.68,
+          "confidence": 0.5913463234901428
+        },
+        {
+          "chunk_number": 38,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8994483351707458,
+          "threshold": 0.68,
+          "confidence": 0.8994483351707458,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 39,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8476184010505676,
+          "threshold": 0.68,
+          "confidence": 0.8476184010505676,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 40,
+          "verdict": "secure",
+          "ml_prediction": 0,
+          "ml_confidence": 0.6843586564064026,
+          "threshold": 0.68,
+          "confidence": 0.6843586564064026,
+          "is_secure": true
+        },
+        {
+          "chunk_number": 41,
+          "verdict": "uncertain",
+          "ml_confidence": 0.6005651950836182,
+          "threshold": 0.68,
+          "confidence": 0.6005651950836182
+        },
+        {
+          "chunk_number": 42,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7095568180084229,
+          "threshold": 0.68,
+          "confidence": 0.7095568180084229,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 43,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5798946619033813,
+          "threshold": 0.68,
+          "confidence": 0.5798946619033813
+        },
+        {
+          "chunk_number": 44,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5015113949775696,
+          "threshold": 0.68,
+          "confidence": 0.5015113949775696
+        },
+        {
+          "chunk_number": 45,
+          "verdict": "uncertain",
+          "ml_confidence": 0.6488576531410217,
+          "threshold": 0.68,
+          "confidence": 0.6488576531410217
+        },
+        {
+          "chunk_number": 46,
+          "verdict": "uncertain",
+          "ml_confidence": 0.535270631313324,
+          "threshold": 0.68,
+          "confidence": 0.535270631313324
+        },
+        {
+          "chunk_number": 47,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7633682489395142,
+          "threshold": 0.68,
+          "confidence": 0.7633682489395142,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 48,
+          "verdict": "uncertain",
+          "ml_confidence": 0.6200872659683228,
+          "threshold": 0.68,
+          "confidence": 0.6200872659683228
+        },
+        {
+          "chunk_number": 49,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.752919614315033,
+          "threshold": 0.68,
+          "confidence": 0.752919614315033,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 50,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9021288752555847,
+          "threshold": 0.68,
+          "confidence": 0.9021288752555847,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 51,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5750904083251953,
+          "threshold": 0.68,
+          "confidence": 0.5750904083251953
+        },
+        {
+          "chunk_number": 52,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7574573755264282,
+          "threshold": 0.68,
+          "confidence": 0.7574573755264282,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 53,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8455039858818054,
+          "threshold": 0.68,
+          "confidence": 0.8455039858818054,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 54,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.6816864013671875,
+          "threshold": 0.68,
+          "confidence": 0.6816864013671875,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 55,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5131073594093323,
+          "threshold": 0.68,
+          "confidence": 0.5131073594093323
+        },
+        {
+          "chunk_number": 56,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8570330142974854,
+          "threshold": 0.68,
+          "confidence": 0.8570330142974854,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 57,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5136544704437256,
+          "threshold": 0.68,
+          "confidence": 0.5136544704437256
+        },
+        {
+          "chunk_number": 58,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5805491209030151,
+          "threshold": 0.68,
+          "confidence": 0.5805491209030151
+        },
+        {
+          "chunk_number": 59,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5263808369636536,
+          "threshold": 0.68,
+          "confidence": 0.5263808369636536
+        },
+        {
+          "chunk_number": 60,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5214009284973145,
+          "threshold": 0.68,
+          "confidence": 0.5214009284973145
+        },
+        {
+          "chunk_number": 61,
+          "verdict": "uncertain",
+          "ml_confidence": 0.6257041692733765,
+          "threshold": 0.68,
+          "confidence": 0.6257041692733765
+        },
+        {
+          "chunk_number": 62,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5795519351959229,
+          "threshold": 0.68,
+          "confidence": 0.5795519351959229
+        },
+        {
+          "chunk_number": 63,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.938803493976593,
+          "threshold": 0.68,
+          "confidence": 0.938803493976593,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 64,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7910975813865662,
+          "threshold": 0.68,
+          "confidence": 0.7910975813865662,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 65,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9360238313674927,
+          "threshold": 0.68,
+          "confidence": 0.9360238313674927,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 66,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7490090131759644,
+          "threshold": 0.68,
+          "confidence": 0.7490090131759644,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 67,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8621899485588074,
+          "threshold": 0.68,
+          "confidence": 0.8621899485588074,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 68,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8064825534820557,
+          "threshold": 0.68,
+          "confidence": 0.8064825534820557,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 69,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7015531659126282,
+          "threshold": 0.68,
+          "confidence": 0.7015531659126282,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 70,
+          "verdict": "uncertain",
+          "ml_confidence": 0.528281033039093,
+          "threshold": 0.68,
+          "confidence": 0.528281033039093
+        },
+        {
+          "chunk_number": 71,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7119669914245605,
+          "threshold": 0.68,
+          "confidence": 0.7119669914245605,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 72,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9087562561035156,
+          "threshold": 0.68,
+          "confidence": 0.9087562561035156,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 73,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5918269157409668,
+          "threshold": 0.68,
+          "confidence": 0.5918269157409668
+        },
+        {
+          "chunk_number": 74,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7824856638908386,
+          "threshold": 0.68,
+          "confidence": 0.7824856638908386,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 75,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8766346573829651,
+          "threshold": 0.68,
+          "confidence": 0.8766346573829651,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 76,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8047923445701599,
+          "threshold": 0.68,
+          "confidence": 0.8047923445701599,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 77,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5535008907318115,
+          "threshold": 0.68,
+          "confidence": 0.5535008907318115
+        },
+        {
+          "chunk_number": 78,
+          "verdict": "uncertain",
+          "ml_confidence": 0.6578672528266907,
+          "threshold": 0.68,
+          "confidence": 0.6578672528266907
+        },
+        {
+          "chunk_number": 79,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5014369487762451,
+          "threshold": 0.68,
+          "confidence": 0.5014369487762451
+        },
+        {
+          "chunk_number": 80,
+          "verdict": "uncertain",
+          "ml_confidence": 0.551211953163147,
+          "threshold": 0.68,
+          "confidence": 0.551211953163147
+        },
+        {
+          "chunk_number": 81,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.696295440196991,
+          "threshold": 0.68,
+          "confidence": 0.696295440196991,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 82,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8169441223144531,
+          "threshold": 0.68,
+          "confidence": 0.8169441223144531,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 83,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9061286449432373,
+          "threshold": 0.68,
+          "confidence": 0.9061286449432373,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 84,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5699213743209839,
+          "threshold": 0.68,
+          "confidence": 0.5699213743209839
+        },
+        {
+          "chunk_number": 85,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8716530203819275,
+          "threshold": 0.68,
+          "confidence": 0.8716530203819275,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 86,
+          "verdict": "uncertain",
+          "ml_confidence": 0.6679679155349731,
+          "threshold": 0.68,
+          "confidence": 0.6679679155349731
+        },
+        {
+          "chunk_number": 87,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5768381953239441,
+          "threshold": 0.68,
+          "confidence": 0.5768381953239441
+        },
+        {
+          "chunk_number": 88,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8786594867706299,
+          "threshold": 0.68,
+          "confidence": 0.8786594867706299,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 89,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5239211916923523,
+          "threshold": 0.68,
+          "confidence": 0.5239211916923523
+        },
+        {
+          "chunk_number": 90,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7343664765357971,
+          "threshold": 0.68,
+          "confidence": 0.7343664765357971,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 91,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7336975336074829,
+          "threshold": 0.68,
+          "confidence": 0.7336975336074829,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 92,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5927427411079407,
+          "threshold": 0.68,
+          "confidence": 0.5927427411079407
+        },
+        {
+          "chunk_number": 93,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9764524102210999,
+          "threshold": 0.68,
+          "confidence": 0.9764524102210999,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 94,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.6893250346183777,
+          "threshold": 0.68,
+          "confidence": 0.6893250346183777,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 95,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5387821793556213,
+          "threshold": 0.68,
+          "confidence": 0.5387821793556213
+        },
+        {
+          "chunk_number": 96,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5803580284118652,
+          "threshold": 0.68,
+          "confidence": 0.5803580284118652
+        },
+        {
+          "chunk_number": 97,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7712204456329346,
+          "threshold": 0.68,
+          "confidence": 0.7712204456329346,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 98,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8042845129966736,
+          "threshold": 0.68,
+          "confidence": 0.8042845129966736,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 99,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5159298181533813,
+          "threshold": 0.68,
+          "confidence": 0.5159298181533813
+        },
+        {
+          "chunk_number": 100,
+          "verdict": "uncertain",
+          "ml_confidence": 0.6786493062973022,
+          "threshold": 0.68,
+          "confidence": 0.6786493062973022
+        },
+        {
+          "chunk_number": 101,
+          "verdict": "uncertain",
+          "ml_confidence": 0.6092616319656372,
+          "threshold": 0.68,
+          "confidence": 0.6092616319656372
+        },
+        {
+          "chunk_number": 102,
+          "verdict": "uncertain",
+          "ml_confidence": 0.5447367429733276,
+          "threshold": 0.68,
+          "confidence": 0.5447367429733276
+        },
+        {
+          "chunk_number": 103,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9531345963478088,
+          "threshold": 0.68,
+          "confidence": 0.9531345963478088,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 104,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9382109642028809,
+          "threshold": 0.68,
+          "confidence": 0.9382109642028809,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 105,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8928233981132507,
+          "threshold": 0.68,
+          "confidence": 0.8928233981132507,
+          "is_secure": false
+        }
+      ],
+      "file_size": 89867,
+      "vulnerability_summary": {},
+      "risk_score": 12.0
+    },
+    {
+      "file_path": "exploitdb\\package.json",
+      "is_secure": false,
+      "overall_confidence": 0.0,
+      "chunks_analyzed": 1,
+      "insecure_chunks": 1,
+      "total_risk_score": 2.0,
+      "chunk_details": [
+        {
+          "chunk_number": 1,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9981527924537659,
+          "threshold": 0.68,
+          "confidence": 0.9981527924537659,
+          "is_secure": false
+        }
+      ],
+      "file_size": 816,
+      "vulnerability_summary": {},
+      "risk_score": 20.0
+    },
+    {
+      "file_path": "exploitdb\\README.md",
+      "is_secure": false,
+      "overall_confidence": 0.0,
+      "chunks_analyzed": 4,
+      "insecure_chunks": 4,
+      "total_risk_score": 8.0,
+      "chunk_details": [
+        {
+          "chunk_number": 1,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9521079659461975,
+          "threshold": 0.68,
+          "confidence": 0.9521079659461975,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 2,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9611729383468628,
+          "threshold": 0.7000000000000001,
+          "confidence": 0.9611729383468628,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 3,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9904462099075317,
+          "threshold": 0.65,
+          "confidence": 0.9904462099075317,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 4,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9216868877410889,
+          "threshold": 0.68,
+          "confidence": 0.9216868877410889,
+          "is_secure": false
+        }
+      ],
+      "file_size": 7548,
+      "vulnerability_summary": {},
+      "risk_score": 20.0
+    },
+    {
+      "file_path": "exploitdb\\tsconfig.json",
+      "is_secure": false,
+      "overall_confidence": 0.0,
+      "chunks_analyzed": 1,
+      "insecure_chunks": 1,
+      "total_risk_score": 2.0,
+      "chunk_details": [
+        {
+          "chunk_number": 1,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.997940719127655,
+          "threshold": 0.65,
+          "confidence": 0.997940719127655,
+          "is_secure": false
+        }
+      ],
+      "file_size": 418,
+      "vulnerability_summary": {},
+      "risk_score": 20.0
+    },
+    {
+      "file_path": "exploitdb\\dist\\cve-matcher.js",
+      "is_secure": false,
+      "overall_confidence": 0.0,
+      "chunks_analyzed": 4,
+      "insecure_chunks": 4,
+      "total_risk_score": 91.0,
+      "chunk_details": [
+        {
+          "chunk_number": 1,
+          "verdict": "insecure",
+          "heuristics": [
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 2,
+              "context": "\"use strict\";\nvar __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {\n    if (k2 === undefined) k2 = k;\n    var desc = Object.getOwnPropertyDescriptor(m, k);",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 6,
+              "context": "    if (k2 === undefined) k2 = k;\n    var desc = Object.getOwnPropertyDescriptor(m, k);\n    if (!desc || (\"get\" in desc ? !m.__esModule : desc.writable || desc.configurable)) {\n      desc = { enumerable: true, get: function() { return m[k]; } };\n    }\n    Object.defineProperty(o, k2, desc);",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 9,
+              "context": "      desc = { enumerable: true, get: function() { return m[k]; } };\n    }\n    Object.defineProperty(o, k2, desc);\n}) : (function(o, m, k, k2) {\n    if (k2 === undefined) k2 = k;\n    o[k2] = m[k];",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 13,
+              "context": "    if (k2 === undefined) k2 = k;\n    o[k2] = m[k];\n}));\nvar __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {\n    Object.defineProperty(o, \"default\", { enumerable: true, value: v });\n}) : function(o, v) {",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 15,
+              "context": "}));\nvar __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {\n    Object.defineProperty(o, \"default\", { enumerable: true, value: v });\n}) : function(o, v) {\n    o[\"default\"] = v;\n});",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 18,
+              "context": "}) : function(o, v) {\n    o[\"default\"] = v;\n});\nvar __importStar = (this && this.__importStar) || (function () {\n    var ownKeys = function(o) {\n        ownKeys = Object.getOwnPropertyNames || function (o) {",
+              "code_snippet": "function ("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 19,
+              "context": "    o[\"default\"] = v;\n});\nvar __importStar = (this && this.__importStar) || (function () {\n    var ownKeys = function(o) {\n        ownKeys = Object.getOwnPropertyNames || function (o) {\n            var ar = [];",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 20,
+              "context": "});\nvar __importStar = (this && this.__importStar) || (function () {\n    var ownKeys = function(o) {\n        ownKeys = Object.getOwnPropertyNames || function (o) {\n            var ar = [];\n            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;",
+              "code_snippet": "function ("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 27,
+              "context": "        };\n        return ownKeys(o);\n    };\n    return function (mod) {\n        if (mod && mod.__esModule) return mod;\n        var result = {};",
+              "code_snippet": "function ("
+            }
+          ],
+          "critical_findings": 9,
+          "medium_findings": 0,
+          "confidence": 1.0,
+          "threshold_used": 0.68
+        },
+        {
+          "chunk_number": 2,
+          "verdict": "insecure",
+          "heuristics": [
+            {
+              "pattern": "JSON\\.parse\\s*\\([^)]*\\)",
+              "description": "JSON Injection",
+              "severity": 0.6,
+              "confidence": 1.0,
+              "line_number": 19,
+              "context": "        const cvePath = path.join('./data/exploitdb', 'cve_data.json');\n        if (fs.existsSync(cvePath)) {\n            try {\n                this.cveData = JSON.parse(fs.readFileSync(cvePath, 'utf8'));\n            }\n            catch (error) {",
+              "code_snippet": "JSON.parse(fs.readFileSync(cvePath, 'utf8')"
+            }
+          ],
+          "critical_findings": 0,
+          "medium_findings": 1,
+          "confidence": 1.0,
+          "threshold_used": 0.68
+        },
+        {
+          "chunk_number": 3,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9990991353988647,
+          "threshold": 0.68,
+          "confidence": 0.9990991353988647,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 4,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9987722039222717,
+          "threshold": 0.68,
+          "confidence": 0.9987722039222717,
+          "is_secure": false
+        }
+      ],
+      "file_size": 4635,
+      "vulnerability_summary": {},
+      "risk_score": 100
+    },
+    {
+      "file_path": "exploitdb\\dist\\database.js",
+      "is_secure": false,
+      "overall_confidence": 0.0,
+      "chunks_analyzed": 9,
+      "insecure_chunks": 9,
+      "total_risk_score": 104.0,
+      "chunk_details": [
+        {
+          "chunk_number": 1,
+          "verdict": "insecure",
+          "heuristics": [
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 2,
+              "context": "\"use strict\";\nvar __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {\n    if (k2 === undefined) k2 = k;\n    var desc = Object.getOwnPropertyDescriptor(m, k);",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 6,
+              "context": "    if (k2 === undefined) k2 = k;\n    var desc = Object.getOwnPropertyDescriptor(m, k);\n    if (!desc || (\"get\" in desc ? !m.__esModule : desc.writable || desc.configurable)) {\n      desc = { enumerable: true, get: function() { return m[k]; } };\n    }\n    Object.defineProperty(o, k2, desc);",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 9,
+              "context": "      desc = { enumerable: true, get: function() { return m[k]; } };\n    }\n    Object.defineProperty(o, k2, desc);\n}) : (function(o, m, k, k2) {\n    if (k2 === undefined) k2 = k;\n    o[k2] = m[k];",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 13,
+              "context": "    if (k2 === undefined) k2 = k;\n    o[k2] = m[k];\n}));\nvar __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {\n    Object.defineProperty(o, \"default\", { enumerable: true, value: v });\n}) : function(o, v) {",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 15,
+              "context": "}));\nvar __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {\n    Object.defineProperty(o, \"default\", { enumerable: true, value: v });\n}) : function(o, v) {\n    o[\"default\"] = v;\n});",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 18,
+              "context": "}) : function(o, v) {\n    o[\"default\"] = v;\n});\nvar __importStar = (this && this.__importStar) || (function () {\n    var ownKeys = function(o) {\n        ownKeys = Object.getOwnPropertyNames || function (o) {",
+              "code_snippet": "function ("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 19,
+              "context": "    o[\"default\"] = v;\n});\nvar __importStar = (this && this.__importStar) || (function () {\n    var ownKeys = function(o) {\n        ownKeys = Object.getOwnPropertyNames || function (o) {\n            var ar = [];",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 20,
+              "context": "});\nvar __importStar = (this && this.__importStar) || (function () {\n    var ownKeys = function(o) {\n        ownKeys = Object.getOwnPropertyNames || function (o) {\n            var ar = [];\n            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;",
+              "code_snippet": "function ("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 27,
+              "context": "        };\n        return ownKeys(o);\n    };\n    return function (mod) {\n        if (mod && mod.__esModule) return mod;\n        var result = {};",
+              "code_snippet": "function ("
+            }
+          ],
+          "critical_findings": 9,
+          "medium_findings": 0,
+          "confidence": 1.0,
+          "threshold_used": 0.68
+        },
+        {
+          "chunk_number": 2,
+          "verdict": "insecure",
+          "heuristics": [
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 6,
+              "context": "        return result;\n    };\n})();\nvar __importDefault = (this && this.__importDefault) || function (mod) {\n    return (mod && mod.__esModule) ? mod : { \"default\": mod };\n};",
+              "code_snippet": "function ("
+            }
+          ],
+          "critical_findings": 1,
+          "medium_findings": 0,
+          "confidence": 1.0,
+          "threshold_used": 0.68
+        },
+        {
+          "chunk_number": 3,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9987902045249939,
+          "threshold": 0.68,
+          "confidence": 0.9987902045249939,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 4,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.8590657711029053,
+          "threshold": 0.63,
+          "confidence": 0.8590657711029053,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 5,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9978430271148682,
+          "threshold": 0.63,
+          "confidence": 0.9978430271148682,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 6,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9980554580688477,
+          "threshold": 0.68,
+          "confidence": 0.9980554580688477,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 7,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9973388314247131,
+          "threshold": 0.68,
+          "confidence": 0.9973388314247131,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 8,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9990793466567993,
+          "threshold": 0.68,
+          "confidence": 0.9990793466567993,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 9,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9987261891365051,
+          "threshold": 0.68,
+          "confidence": 0.9987261891365051,
+          "is_secure": false
+        }
+      ],
+      "file_size": 8535,
+      "vulnerability_summary": {},
+      "risk_score": 100
+    },
+    {
+      "file_path": "exploitdb\\dist\\downloader.js",
+      "is_secure": false,
+      "overall_confidence": 0.0,
+      "chunks_analyzed": 7,
+      "insecure_chunks": 7,
+      "total_risk_score": 100.0,
+      "chunk_details": [
+        {
+          "chunk_number": 1,
+          "verdict": "insecure",
+          "heuristics": [
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 2,
+              "context": "\"use strict\";\nvar __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {\n    if (k2 === undefined) k2 = k;\n    var desc = Object.getOwnPropertyDescriptor(m, k);",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 6,
+              "context": "    if (k2 === undefined) k2 = k;\n    var desc = Object.getOwnPropertyDescriptor(m, k);\n    if (!desc || (\"get\" in desc ? !m.__esModule : desc.writable || desc.configurable)) {\n      desc = { enumerable: true, get: function() { return m[k]; } };\n    }\n    Object.defineProperty(o, k2, desc);",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 9,
+              "context": "      desc = { enumerable: true, get: function() { return m[k]; } };\n    }\n    Object.defineProperty(o, k2, desc);\n}) : (function(o, m, k, k2) {\n    if (k2 === undefined) k2 = k;\n    o[k2] = m[k];",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 13,
+              "context": "    if (k2 === undefined) k2 = k;\n    o[k2] = m[k];\n}));\nvar __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {\n    Object.defineProperty(o, \"default\", { enumerable: true, value: v });\n}) : function(o, v) {",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 15,
+              "context": "}));\nvar __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {\n    Object.defineProperty(o, \"default\", { enumerable: true, value: v });\n}) : function(o, v) {\n    o[\"default\"] = v;\n});",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 18,
+              "context": "}) : function(o, v) {\n    o[\"default\"] = v;\n});\nvar __importStar = (this && this.__importStar) || (function () {\n    var ownKeys = function(o) {\n        ownKeys = Object.getOwnPropertyNames || function (o) {",
+              "code_snippet": "function ("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 19,
+              "context": "    o[\"default\"] = v;\n});\nvar __importStar = (this && this.__importStar) || (function () {\n    var ownKeys = function(o) {\n        ownKeys = Object.getOwnPropertyNames || function (o) {\n            var ar = [];",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 20,
+              "context": "});\nvar __importStar = (this && this.__importStar) || (function () {\n    var ownKeys = function(o) {\n        ownKeys = Object.getOwnPropertyNames || function (o) {\n            var ar = [];\n            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;",
+              "code_snippet": "function ("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 27,
+              "context": "        };\n        return ownKeys(o);\n    };\n    return function (mod) {\n        if (mod && mod.__esModule) return mod;\n        var result = {};",
+              "code_snippet": "function ("
+            }
+          ],
+          "critical_findings": 9,
+          "medium_findings": 0,
+          "confidence": 1.0,
+          "threshold_used": 0.68
+        },
+        {
+          "chunk_number": 2,
+          "verdict": "insecure",
+          "heuristics": [
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 6,
+              "context": "        return result;\n    };\n})();\nvar __importDefault = (this && this.__importDefault) || function (mod) {\n    return (mod && mod.__esModule) ? mod : { \"default\": mod };\n};",
+              "code_snippet": "function ("
+            }
+          ],
+          "critical_findings": 1,
+          "medium_findings": 0,
+          "confidence": 1.0,
+          "threshold_used": 0.68
+        },
+        {
+          "chunk_number": 3,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9983760118484497,
+          "threshold": 0.68,
+          "confidence": 0.9983760118484497,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 4,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9990123510360718,
+          "threshold": 0.68,
+          "confidence": 0.9990123510360718,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 5,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9988693594932556,
+          "threshold": 0.68,
+          "confidence": 0.9988693594932556,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 6,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9991776347160339,
+          "threshold": 0.68,
+          "confidence": 0.9991776347160339,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 7,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9989018440246582,
+          "threshold": 0.68,
+          "confidence": 0.9989018440246582,
+          "is_secure": false
+        }
+      ],
+      "file_size": 7817,
+      "vulnerability_summary": {},
+      "risk_score": 100
+    },
+    {
+      "file_path": "exploitdb\\dist\\exporter.js",
+      "is_secure": false,
+      "overall_confidence": 0.0,
+      "chunks_analyzed": 3,
+      "insecure_chunks": 3,
+      "total_risk_score": 85.0,
+      "chunk_details": [
+        {
+          "chunk_number": 1,
+          "verdict": "insecure",
+          "heuristics": [
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 2,
+              "context": "\"use strict\";\nvar __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {\n    if (k2 === undefined) k2 = k;\n    var desc = Object.getOwnPropertyDescriptor(m, k);",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 6,
+              "context": "    if (k2 === undefined) k2 = k;\n    var desc = Object.getOwnPropertyDescriptor(m, k);\n    if (!desc || (\"get\" in desc ? !m.__esModule : desc.writable || desc.configurable)) {\n      desc = { enumerable: true, get: function() { return m[k]; } };\n    }\n    Object.defineProperty(o, k2, desc);",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 9,
+              "context": "      desc = { enumerable: true, get: function() { return m[k]; } };\n    }\n    Object.defineProperty(o, k2, desc);\n}) : (function(o, m, k, k2) {\n    if (k2 === undefined) k2 = k;\n    o[k2] = m[k];",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 13,
+              "context": "    if (k2 === undefined) k2 = k;\n    o[k2] = m[k];\n}));\nvar __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {\n    Object.defineProperty(o, \"default\", { enumerable: true, value: v });\n}) : function(o, v) {",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 15,
+              "context": "}));\nvar __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {\n    Object.defineProperty(o, \"default\", { enumerable: true, value: v });\n}) : function(o, v) {\n    o[\"default\"] = v;\n});",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 18,
+              "context": "}) : function(o, v) {\n    o[\"default\"] = v;\n});\nvar __importStar = (this && this.__importStar) || (function () {\n    var ownKeys = function(o) {\n        ownKeys = Object.getOwnPropertyNames || function (o) {",
+              "code_snippet": "function ("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 19,
+              "context": "    o[\"default\"] = v;\n});\nvar __importStar = (this && this.__importStar) || (function () {\n    var ownKeys = function(o) {\n        ownKeys = Object.getOwnPropertyNames || function (o) {\n            var ar = [];",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 20,
+              "context": "});\nvar __importStar = (this && this.__importStar) || (function () {\n    var ownKeys = function(o) {\n        ownKeys = Object.getOwnPropertyNames || function (o) {\n            var ar = [];\n            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;",
+              "code_snippet": "function ("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 27,
+              "context": "        };\n        return ownKeys(o);\n    };\n    return function (mod) {\n        if (mod && mod.__esModule) return mod;\n        var result = {};",
+              "code_snippet": "function ("
+            }
+          ],
+          "critical_findings": 9,
+          "medium_findings": 0,
+          "confidence": 1.0,
+          "threshold_used": 0.68
+        },
+        {
+          "chunk_number": 2,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9992006421089172,
+          "threshold": 0.68,
+          "confidence": 0.9992006421089172,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 3,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9992766976356506,
+          "threshold": 0.68,
+          "confidence": 0.9992766976356506,
+          "is_secure": false
+        }
+      ],
+      "file_size": 3413,
+      "vulnerability_summary": {},
+      "risk_score": 100
+    },
+    {
+      "file_path": "exploitdb\\dist\\index.js",
+      "is_secure": false,
+      "overall_confidence": 0.0,
+      "chunks_analyzed": 9,
+      "insecure_chunks": 9,
+      "total_risk_score": 25.0,
+      "chunk_details": [
+        {
+          "chunk_number": 1,
+          "verdict": "insecure",
+          "heuristics": [
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 3,
+              "context": "#!/usr/bin/env node\n\"use strict\";\nvar __importDefault = (this && this.__importDefault) || function (mod) {\n    return (mod && mod.__esModule) ? mod : { \"default\": mod };\n};",
+              "code_snippet": "function ("
+            }
+          ],
+          "critical_findings": 1,
+          "medium_findings": 0,
+          "confidence": 1.0,
+          "threshold_used": 0.68
+        },
+        {
+          "chunk_number": 2,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9976810216903687,
+          "threshold": 0.68,
+          "confidence": 0.9976810216903687,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 3,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9976924657821655,
+          "threshold": 0.68,
+          "confidence": 0.9976924657821655,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 4,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9987926483154297,
+          "threshold": 0.68,
+          "confidence": 0.9987926483154297,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 5,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.7081172466278076,
+          "threshold": 0.68,
+          "confidence": 0.7081172466278076,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 6,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9918161034584045,
+          "threshold": 0.63,
+          "confidence": 0.9918161034584045,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 7,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9891153573989868,
+          "threshold": 0.68,
+          "confidence": 0.9891153573989868,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 8,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9980098605155945,
+          "threshold": 0.68,
+          "confidence": 0.9980098605155945,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 9,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9983845949172974,
+          "threshold": 0.68,
+          "confidence": 0.9983845949172974,
+          "is_secure": false
+        }
+      ],
+      "file_size": 8970,
+      "vulnerability_summary": {},
+      "risk_score": 27.77777777777778
+    },
+    {
+      "file_path": "exploitdb\\dist\\searcher.js",
+      "is_secure": false,
+      "overall_confidence": 0.0,
+      "chunks_analyzed": 11,
+      "insecure_chunks": 11,
+      "total_risk_score": 108.0,
+      "chunk_details": [
+        {
+          "chunk_number": 1,
+          "verdict": "insecure",
+          "heuristics": [
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 2,
+              "context": "\"use strict\";\nvar __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {\n    if (k2 === undefined) k2 = k;\n    var desc = Object.getOwnPropertyDescriptor(m, k);",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 6,
+              "context": "    if (k2 === undefined) k2 = k;\n    var desc = Object.getOwnPropertyDescriptor(m, k);\n    if (!desc || (\"get\" in desc ? !m.__esModule : desc.writable || desc.configurable)) {\n      desc = { enumerable: true, get: function() { return m[k]; } };\n    }\n    Object.defineProperty(o, k2, desc);",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 9,
+              "context": "      desc = { enumerable: true, get: function() { return m[k]; } };\n    }\n    Object.defineProperty(o, k2, desc);\n}) : (function(o, m, k, k2) {\n    if (k2 === undefined) k2 = k;\n    o[k2] = m[k];",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 13,
+              "context": "    if (k2 === undefined) k2 = k;\n    o[k2] = m[k];\n}));\nvar __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {\n    Object.defineProperty(o, \"default\", { enumerable: true, value: v });\n}) : function(o, v) {",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 15,
+              "context": "}));\nvar __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {\n    Object.defineProperty(o, \"default\", { enumerable: true, value: v });\n}) : function(o, v) {\n    o[\"default\"] = v;\n});",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 18,
+              "context": "}) : function(o, v) {\n    o[\"default\"] = v;\n});\nvar __importStar = (this && this.__importStar) || (function () {\n    var ownKeys = function(o) {\n        ownKeys = Object.getOwnPropertyNames || function (o) {",
+              "code_snippet": "function ("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 19,
+              "context": "    o[\"default\"] = v;\n});\nvar __importStar = (this && this.__importStar) || (function () {\n    var ownKeys = function(o) {\n        ownKeys = Object.getOwnPropertyNames || function (o) {\n            var ar = [];",
+              "code_snippet": "function("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 20,
+              "context": "});\nvar __importStar = (this && this.__importStar) || (function () {\n    var ownKeys = function(o) {\n        ownKeys = Object.getOwnPropertyNames || function (o) {\n            var ar = [];\n            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;",
+              "code_snippet": "function ("
+            },
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 27,
+              "context": "        };\n        return ownKeys(o);\n    };\n    return function (mod) {\n        if (mod && mod.__esModule) return mod;\n        var result = {};",
+              "code_snippet": "function ("
+            }
+          ],
+          "critical_findings": 9,
+          "medium_findings": 0,
+          "confidence": 1.0,
+          "threshold_used": 0.68
+        },
+        {
+          "chunk_number": 2,
+          "verdict": "insecure",
+          "heuristics": [
+            {
+              "pattern": "Function\\s*\\(",
+              "description": "Arbitrary Code Execution (JS)",
+              "severity": 0.9,
+              "confidence": 1.0,
+              "line_number": 6,
+              "context": "        return result;\n    };\n})();\nvar __importDefault = (this && this.__importDefault) || function (mod) {\n    return (mod && mod.__esModule) ? mod : { \"default\": mod };\n};",
+              "code_snippet": "function ("
+            }
+          ],
+          "critical_findings": 1,
+          "medium_findings": 0,
+          "confidence": 1.0,
+          "threshold_used": 0.68
+        },
+        {
+          "chunk_number": 3,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9894757270812988,
+          "threshold": 0.68,
+          "confidence": 0.9894757270812988,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 4,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9984649419784546,
+          "threshold": 0.68,
+          "confidence": 0.9984649419784546,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 5,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9990705847740173,
+          "threshold": 0.68,
+          "confidence": 0.9990705847740173,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 6,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9982948899269104,
+          "threshold": 0.68,
+          "confidence": 0.9982948899269104,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 7,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9958964586257935,
+          "threshold": 0.68,
+          "confidence": 0.9958964586257935,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 8,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9980979561805725,
+          "threshold": 0.68,
+          "confidence": 0.9980979561805725,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 9,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9989016056060791,
+          "threshold": 0.68,
+          "confidence": 0.9989016056060791,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 10,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9916296601295471,
+          "threshold": 0.68,
+          "confidence": 0.9916296601295471,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 11,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.998256504535675,
+          "threshold": 0.68,
+          "confidence": 0.998256504535675,
+          "is_secure": false
+        }
+      ],
+      "file_size": 12237,
+      "vulnerability_summary": {},
+      "risk_score": 98.18181818181819
+    },
+    {
+      "file_path": "exploitdb\\dist\\types.js",
+      "is_secure": false,
+      "overall_confidence": 0.0,
+      "chunks_analyzed": 1,
+      "insecure_chunks": 1,
+      "total_risk_score": 2.0,
+      "chunk_details": [
+        {
+          "chunk_number": 1,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9972067475318909,
+          "threshold": 0.65,
+          "confidence": 0.9972067475318909,
+          "is_secure": false
+        }
+      ],
+      "file_size": 77,
+      "vulnerability_summary": {},
+      "risk_score": 20.0
+    },
+    {
+      "file_path": "exploitdb\\src\\cve-matcher.ts",
+      "is_secure": false,
+      "overall_confidence": 0.0,
+      "chunks_analyzed": 2,
+      "insecure_chunks": 2,
+      "total_risk_score": 8.0,
+      "chunk_details": [
+        {
+          "chunk_number": 1,
+          "verdict": "insecure",
+          "heuristics": [
+            {
+              "pattern": "JSON\\.parse\\s*\\([^)]*\\)",
+              "description": "JSON Injection",
+              "severity": 0.6,
+              "confidence": 1.0,
+              "line_number": 16,
+              "context": "    const cvePath = path.join('./data/exploitdb', 'cve_data.json');\n    if (fs.existsSync(cvePath)) {\n      try {\n        this.cveData = JSON.parse(fs.readFileSync(cvePath, 'utf8'));\n      } catch (error) {\n        console.log('Failed to load CVE data');",
+              "code_snippet": "JSON.parse(fs.readFileSync(cvePath, 'utf8')"
+            }
+          ],
+          "critical_findings": 0,
+          "medium_findings": 1,
+          "confidence": 1.0,
+          "threshold_used": 0.68
+        },
+        {
+          "chunk_number": 2,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9988259673118591,
+          "threshold": 0.68,
+          "confidence": 0.9988259673118591,
+          "is_secure": false
+        }
+      ],
+      "file_size": 2926,
+      "vulnerability_summary": {},
+      "risk_score": 40.0
+    },
+    {
+      "file_path": "exploitdb\\src\\database.ts",
+      "is_secure": false,
+      "overall_confidence": 0.0,
+      "chunks_analyzed": 6,
+      "insecure_chunks": 6,
+      "total_risk_score": 12.0,
+      "chunk_details": [
+        {
+          "chunk_number": 1,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9991897940635681,
+          "threshold": 0.68,
+          "confidence": 0.9991897940635681,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 2,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9991809725761414,
+          "threshold": 0.68,
+          "confidence": 0.9991809725761414,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 3,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9975911378860474,
+          "threshold": 0.68,
+          "confidence": 0.9975911378860474,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 4,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9985629916191101,
+          "threshold": 0.68,
+          "confidence": 0.9985629916191101,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 5,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9988443851470947,
+          "threshold": 0.68,
+          "confidence": 0.9988443851470947,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 6,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9982364177703857,
+          "threshold": 0.68,
+          "confidence": 0.9982364177703857,
+          "is_secure": false
+        }
+      ],
+      "file_size": 6292,
+      "vulnerability_summary": {},
+      "risk_score": 20.0
+    },
+    {
+      "file_path": "exploitdb\\src\\downloader.ts",
+      "is_secure": false,
+      "overall_confidence": 0.0,
+      "chunks_analyzed": 4,
+      "insecure_chunks": 4,
+      "total_risk_score": 8.0,
+      "chunk_details": [
+        {
+          "chunk_number": 1,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9993035793304443,
+          "threshold": 0.68,
+          "confidence": 0.9993035793304443,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 2,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9992225170135498,
+          "threshold": 0.68,
+          "confidence": 0.9992225170135498,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 3,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9991492033004761,
+          "threshold": 0.68,
+          "confidence": 0.9991492033004761,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 4,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9991625547409058,
+          "threshold": 0.68,
+          "confidence": 0.9991625547409058,
+          "is_secure": false
+        }
+      ],
+      "file_size": 5392,
+      "vulnerability_summary": {},
+      "risk_score": 20.0
+    },
+    {
+      "file_path": "exploitdb\\src\\exporter.ts",
+      "is_secure": false,
+      "overall_confidence": 0.0,
+      "chunks_analyzed": 2,
+      "insecure_chunks": 2,
+      "total_risk_score": 4.0,
+      "chunk_details": [
+        {
+          "chunk_number": 1,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9993243217468262,
+          "threshold": 0.68,
+          "confidence": 0.9993243217468262,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 2,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9992977380752563,
+          "threshold": 0.68,
+          "confidence": 0.9992977380752563,
+          "is_secure": false
+        }
+      ],
+      "file_size": 1884,
+      "vulnerability_summary": {},
+      "risk_score": 20.0
+    },
+    {
+      "file_path": "exploitdb\\src\\index.ts",
+      "is_secure": false,
+      "overall_confidence": 0.0,
+      "chunks_analyzed": 7,
+      "insecure_chunks": 7,
+      "total_risk_score": 14.0,
+      "chunk_details": [
+        {
+          "chunk_number": 1,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.999072790145874,
+          "threshold": 0.68,
+          "confidence": 0.999072790145874,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 2,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9984740614891052,
+          "threshold": 0.68,
+          "confidence": 0.9984740614891052,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 3,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9985079169273376,
+          "threshold": 0.68,
+          "confidence": 0.9985079169273376,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 4,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9489392638206482,
+          "threshold": 0.68,
+          "confidence": 0.9489392638206482,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 5,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9974793791770935,
+          "threshold": 0.68,
+          "confidence": 0.9974793791770935,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 6,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9989210367202759,
+          "threshold": 0.68,
+          "confidence": 0.9989210367202759,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 7,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.998965859413147,
+          "threshold": 0.68,
+          "confidence": 0.998965859413147,
+          "is_secure": false
+        }
+      ],
+      "file_size": 7671,
+      "vulnerability_summary": {},
+      "risk_score": 20.0
+    },
+    {
+      "file_path": "exploitdb\\src\\searcher.ts",
+      "is_secure": false,
+      "overall_confidence": 0.0,
+      "chunks_analyzed": 8,
+      "insecure_chunks": 8,
+      "total_risk_score": 16.0,
+      "chunk_details": [
+        {
+          "chunk_number": 1,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9992085099220276,
+          "threshold": 0.68,
+          "confidence": 0.9992085099220276,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 2,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9980922341346741,
+          "threshold": 0.68,
+          "confidence": 0.9980922341346741,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 3,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9992510676383972,
+          "threshold": 0.68,
+          "confidence": 0.9992510676383972,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 4,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9987677335739136,
+          "threshold": 0.68,
+          "confidence": 0.9987677335739136,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 5,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.996826708316803,
+          "threshold": 0.68,
+          "confidence": 0.996826708316803,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 6,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.998889148235321,
+          "threshold": 0.68,
+          "confidence": 0.998889148235321,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 7,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9988139867782593,
+          "threshold": 0.68,
+          "confidence": 0.9988139867782593,
+          "is_secure": false
+        },
+        {
+          "chunk_number": 8,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9986680746078491,
+          "threshold": 0.68,
+          "confidence": 0.9986680746078491,
+          "is_secure": false
+        }
+      ],
+      "file_size": 9541,
+      "vulnerability_summary": {},
+      "risk_score": 20.0
+    },
+    {
+      "file_path": "exploitdb\\src\\types.ts",
+      "is_secure": false,
+      "overall_confidence": 0.0,
+      "chunks_analyzed": 1,
+      "insecure_chunks": 1,
+      "total_risk_score": 2.0,
+      "chunk_details": [
+        {
+          "chunk_number": 1,
+          "verdict": "insecure",
+          "ml_prediction": 1,
+          "ml_confidence": 0.9984810948371887,
+          "threshold": 0.65,
+          "confidence": 0.9984810948371887,
+          "is_secure": false
+        }
+      ],
+      "file_size": 702,
+      "vulnerability_summary": {},
+      "risk_score": 20.0
+    }
+  ]
+}

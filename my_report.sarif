@@ -1,0 +1,1565 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "CodebaseSecurityAnalyzer",
+          "version": "1.0",
+          "rules": [
+            {
+              "id": "VULN-0",
+              "name": "Command Injection",
+              "shortDescription": {
+                "text": "Command Injection"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "VULN-1",
+              "name": "Arbitrary Code Execution",
+              "shortDescription": {
+                "text": "Arbitrary Code Execution"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "VULN-2",
+              "name": "Insecure Deserialization",
+              "shortDescription": {
+                "text": "Insecure Deserialization"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "VULN-3",
+              "name": "SQL Injection",
+              "shortDescription": {
+                "text": "SQL Injection"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "VULN-4",
+              "name": "XML Injection",
+              "shortDescription": {
+                "text": "XML Injection"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "VULN-5",
+              "name": "YAML Injection",
+              "shortDescription": {
+                "text": "YAML Injection"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "VULN-6",
+              "name": "Regex Injection",
+              "shortDescription": {
+                "text": "Regex Injection"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "VULN-7",
+              "name": "SSRF",
+              "shortDescription": {
+                "text": "SSRF"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "VULN-8",
+              "name": "TLS Validation Bypass",
+              "shortDescription": {
+                "text": "TLS Validation Bypass"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "VULN-9",
+              "name": "Insecure File Write",
+              "shortDescription": {
+                "text": "Insecure File Write"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "VULN-10",
+              "name": "XSS Vulnerability",
+              "shortDescription": {
+                "text": "XSS Vulnerability"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "VULN-11",
+              "name": "DOM-based XSS",
+              "shortDescription": {
+                "text": "DOM-based XSS"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "VULN-12",
+              "name": "PHP Deserialization Attack",
+              "shortDescription": {
+                "text": "PHP Deserialization Attack"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "VULN-13",
+              "name": "File Inclusion",
+              "shortDescription": {
+                "text": "File Inclusion"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "VULN-14",
+              "name": "Path Traversal",
+              "shortDescription": {
+                "text": "Path Traversal"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "VULN-15",
+              "name": "Weak Hash Function",
+              "shortDescription": {
+                "text": "Weak Hash Function"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "VULN-16",
+              "name": "Hardcoded Credentials",
+              "shortDescription": {
+                "text": "Hardcoded Credentials"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\cve-matcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2,
+                  "startColumn": 1,
+                  "endLine": 3,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\cve-matcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6,
+                  "startColumn": 1,
+                  "endLine": 7,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\cve-matcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 9,
+                  "startColumn": 1,
+                  "endLine": 10,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\cve-matcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 13,
+                  "startColumn": 1,
+                  "endLine": 14,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\cve-matcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 15,
+                  "startColumn": 1,
+                  "endLine": 16,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function ("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\cve-matcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 18,
+                  "startColumn": 1,
+                  "endLine": 19,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\cve-matcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 19,
+                  "startColumn": 1,
+                  "endLine": 20,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function ("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\cve-matcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 20,
+                  "startColumn": 1,
+                  "endLine": 21,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function ("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\cve-matcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 27,
+                  "startColumn": 1,
+                  "endLine": 28,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "warning",
+          "message": {
+            "text": "JSON Injection - JSON.parse(fs.readFileSync(cvePath, 'utf8')"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\cve-matcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 19,
+                  "startColumn": 1,
+                  "endLine": 20,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 60.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\database.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2,
+                  "startColumn": 1,
+                  "endLine": 3,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\database.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6,
+                  "startColumn": 1,
+                  "endLine": 7,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\database.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 9,
+                  "startColumn": 1,
+                  "endLine": 10,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\database.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 13,
+                  "startColumn": 1,
+                  "endLine": 14,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\database.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 15,
+                  "startColumn": 1,
+                  "endLine": 16,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function ("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\database.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 18,
+                  "startColumn": 1,
+                  "endLine": 19,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\database.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 19,
+                  "startColumn": 1,
+                  "endLine": 20,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function ("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\database.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 20,
+                  "startColumn": 1,
+                  "endLine": 21,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function ("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\database.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 27,
+                  "startColumn": 1,
+                  "endLine": 28,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function ("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\database.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6,
+                  "startColumn": 1,
+                  "endLine": 7,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\downloader.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2,
+                  "startColumn": 1,
+                  "endLine": 3,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\downloader.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6,
+                  "startColumn": 1,
+                  "endLine": 7,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\downloader.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 9,
+                  "startColumn": 1,
+                  "endLine": 10,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\downloader.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 13,
+                  "startColumn": 1,
+                  "endLine": 14,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\downloader.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 15,
+                  "startColumn": 1,
+                  "endLine": 16,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function ("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\downloader.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 18,
+                  "startColumn": 1,
+                  "endLine": 19,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\downloader.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 19,
+                  "startColumn": 1,
+                  "endLine": 20,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function ("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\downloader.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 20,
+                  "startColumn": 1,
+                  "endLine": 21,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function ("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\downloader.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 27,
+                  "startColumn": 1,
+                  "endLine": 28,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function ("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\downloader.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6,
+                  "startColumn": 1,
+                  "endLine": 7,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\exporter.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2,
+                  "startColumn": 1,
+                  "endLine": 3,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\exporter.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6,
+                  "startColumn": 1,
+                  "endLine": 7,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\exporter.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 9,
+                  "startColumn": 1,
+                  "endLine": 10,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\exporter.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 13,
+                  "startColumn": 1,
+                  "endLine": 14,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\exporter.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 15,
+                  "startColumn": 1,
+                  "endLine": 16,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function ("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\exporter.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 18,
+                  "startColumn": 1,
+                  "endLine": 19,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\exporter.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 19,
+                  "startColumn": 1,
+                  "endLine": 20,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function ("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\exporter.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 20,
+                  "startColumn": 1,
+                  "endLine": 21,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function ("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\exporter.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 27,
+                  "startColumn": 1,
+                  "endLine": 28,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function ("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\index.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 3,
+                  "startColumn": 1,
+                  "endLine": 4,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\searcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2,
+                  "startColumn": 1,
+                  "endLine": 3,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\searcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6,
+                  "startColumn": 1,
+                  "endLine": 7,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\searcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 9,
+                  "startColumn": 1,
+                  "endLine": 10,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\searcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 13,
+                  "startColumn": 1,
+                  "endLine": 14,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\searcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 15,
+                  "startColumn": 1,
+                  "endLine": 16,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function ("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\searcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 18,
+                  "startColumn": 1,
+                  "endLine": 19,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\searcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 19,
+                  "startColumn": 1,
+                  "endLine": 20,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function ("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\searcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 20,
+                  "startColumn": 1,
+                  "endLine": 21,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function ("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\searcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 27,
+                  "startColumn": 1,
+                  "endLine": 28,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "error",
+          "message": {
+            "text": "Arbitrary Code Execution (JS) - function ("
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\dist\\searcher.js",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6,
+                  "startColumn": 1,
+                  "endLine": 7,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 90.0,
+            "confidence": 1.0
+          }
+        },
+        {
+          "ruleId": "VULN-0",
+          "level": "warning",
+          "message": {
+            "text": "JSON Injection - JSON.parse(fs.readFileSync(cvePath, 'utf8')"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "exploitdb\\src\\cve-matcher.ts",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 16,
+                  "startColumn": 1,
+                  "endLine": 17,
+                  "endColumn": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "risk_score": 60.0,
+            "confidence": 1.0
+          }
+        }
+      ]
+    }
+  ]
+}
